@@ -13,8 +13,8 @@
   <a href="https://github.com/omnifj" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white&logoWidth=20" />
   </a>
-  <a href="https://8io.cc" target="_blank">
-    <img src="https://img.shields.io/badge/个人网站-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  <a href="https://omnifj.github.io" target="_blank">
+    <img src="https://img.shields.io/badge/博客-FF5722?style=for-the-badge&logo=hugo&logoColor=white" />
   </a>
     <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="50" height="50">
 
@@ -53,7 +53,7 @@
         <ul>
           <li>🌱 <strong>当前学习</strong>: 前端工程化 & 全栈开发</li>
           <li>💡 <strong>兴趣领域</strong>: Web3.0 & 可视化</li>
-          <li>📝 <strong>技术博客</strong>: <a href="https://8io.cc">个人博客链接</a></li>
+          <li>📝 <strong>技术博客</strong>: <a href="https://omnifj.github.io">omnifj.github.io</a></li>
         </ul>
       </td>
       <td width="50%">
