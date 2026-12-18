@@ -38,11 +38,6 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=omnifj&theme=tokyonight" alt="3D贡献图" width="100%" />
 </div>
 
-<!-- 动态提交记录 -->
-<h2 align="center">🔥 编码热情火焰图 🔥</h2>
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=omnifj&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D&background=1a1b27&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" alt="提交记录" />
-</div>
 
 <!-- 个人介绍卡片 -->
 <h2 align="center">👨‍💻 关于我 🎯</h2>
